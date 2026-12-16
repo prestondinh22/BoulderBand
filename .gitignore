@@ -1,5 +1,7 @@
 # Prerequisites
 *.d
+#python venv
+bouldering/
 
 # Compiled Object files
 *.slo
@@ -7,6 +9,13 @@
 *.o
 *.obj
 
+
+# KiCad generated files
+.history/
+*.bak
+*.lck
+*.kicad_prl
+*-backups/
 # Precompiled Headers
 *.gch
 *.pch
